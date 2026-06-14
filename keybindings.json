@@ -1,0 +1,11 @@
+[
+{
+  "key": "ctrl+shift+i",
+  "command": "workbench.action.tasks.runTask",
+  "args": "Format C files (42 Norm)"
+},
+{
+  "key": "ctrl+alt+s",
+  "command": "editor.action.reindentlines"
+}
+]

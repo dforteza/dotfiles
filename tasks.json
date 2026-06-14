@@ -1,0 +1,25 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Format C files (42 Norm)",
+            "type": "shell",
+            "command": "norminette ${file}",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Format C files (42 formatter)",
+            "type": "shell",
+            "command": "~/dev/42/tools/c_formatter_42/.venv/bin/c_formatter_42 ${file}",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        }
+    ]
+}
