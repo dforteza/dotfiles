@@ -1,6 +1,6 @@
 [
 {
-  "key": "ctrl+shift+i",
+  "key": "ctrl+alt+n",
   "command": "workbench.action.tasks.runTask",
   "args": "Format C files (42 Norm)"
 },
