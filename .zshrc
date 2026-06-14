@@ -132,3 +132,7 @@ eval "$(zoxide init zsh)"
 
 export LANG=en_US.UTF-8
 export LC_ALL=en_US.UTF-8
+
+# 42 aliases
+alias norm="norminette"
+alias valg="valgrind --leak-check=full --show-leak-kinds=all --track-origins=yes"
