@@ -120,7 +120,7 @@ alias c_formatter_42=~/dev/42/tools/c_formatter_42/.venv/bin/c_formatter_42
 alias ls="eza --icons"
 
 # Herramientas modernas
-alias cat="bat"
+alias cat="batcat"
 alias find="fd"
 alias grep="rg"
 alias ls="eza --icons"
