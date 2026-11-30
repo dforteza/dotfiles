@@ -1,0 +1,13 @@
+[/]
+background-color='#1a1b26'
+background-transparency-percent=15
+bold-color-same-as-fg=true
+cursor-shape='ibeam'
+font='JetBrainsMono Nerd Font Mono 12'
+foreground-color='#c0caf5'
+palette=['#15161e', '#f7768e', '#9ece6a', '#e0af68', '#7aa2f7', '#bb9af7', '#7dcfff', '#a9b1d6', '#414868', '#f7768e', '#9ece6a', '#e0af68', '#7aa2f7', '#bb9af7', '#7dcfff', '#c0caf5']
+use-system-font=false
+use-theme-colors=false
+use-theme-transparency=false
+use-transparent-background=true
+visible-name='ds'
