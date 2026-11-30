@@ -120,7 +120,7 @@ alias c_formatter_42=~/dev/42/tools/c_formatter_42/.venv/bin/c_formatter_42
 alias ls="eza --icons"
 
 # Herramientas modernas
-alias cat="batcat"
+alias bat="batcat"
 alias find="fd"
 alias grep="rg"
 alias ls="eza --icons"
@@ -140,3 +140,6 @@ export MAIL=difortez@student.42madrid.com
 # 42 aliases
 alias norm="norminette"
 alias valg="valgrind --leak-check=full --show-leak-kinds=all --track-origins=yes"
+
+# 42 Pycheck
+pycheck() { autopep8 -i "$@" && flake8 "$@" && mypy "$@" }
